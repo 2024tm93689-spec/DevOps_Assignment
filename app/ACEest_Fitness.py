@@ -1,11 +1,3 @@
-from flask import Flask
-
-app = Flask(__name__)
-
-@app.route('/')
-def home():
-    return "App Working!"
-
-if __name__ == '__main__':
-    print("Starting Flask...")
-    app.run(debug=True)
+@app.route('/plans')
+def plans():
+    return "Gym Plans: Basic | Premium | Pro"
